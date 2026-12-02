@@ -1,0 +1,9 @@
+# Dependencias principales para NeuroSpiker Games (GUI + Notebooks)
+pyserial>=3.5
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+pygame-ce>=2.5.0
+
+# Opcional: para ejecutar los notebooks (.ipynb) en Jupyter / VS Code
+ipykernel>=6.29
